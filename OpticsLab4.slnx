@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="OpticsClient/OpticsClient.csproj" />
+  <Project Path="OpticsServer/OpticsServer.csproj" />
+</Solution>
